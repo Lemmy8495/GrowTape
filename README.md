@@ -10,7 +10,7 @@ Ein schlankes, deutschsprachiges Mac-Tagebuch für Pflanzen, Fotos und persönli
 
 ## Download
 
-GrowTape 1.25.4 für Macs mit **Apple Silicon (M-Chip)**, ab macOS 14. Öffne die DMG aus „Releases“ und ziehe GrowTape in den Ordner „Programme“. **Hinweis zur Installation:** macOS kann GrowTape beim ersten Start blockieren, weil die App nicht von Apple notarifiziert ist. Die Datei ist für Apple-Silicon-Macs vorgesehen. Es gibt keine iPhone- oder Intel-Version.
+GrowTape 1.25.5 für **Intel-Macs und Macs mit M-Chip**, ab macOS 14. Beide Varianten stecken in derselben DMG. Öffne die DMG aus „Releases“ und ziehe GrowTape in den Ordner „Programme“. **Hinweis zur Installation:** macOS kann GrowTape beim ersten Start blockieren, weil die App nicht von Apple notarifiziert ist. Die Intel-Variante wurde gebaut und geprüft, aber noch nicht auf einem echten Intel-Mac gestartet. Es gibt keine iPhone-Version.
 
 ## Ausprobieren und Feedback
 
