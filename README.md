@@ -1,5 +1,7 @@
 # GrowTape
 
+**[Mac-Tester gesucht: Intel oder M-Chip, ab macOS 14](https://github.com/Lemmy8495/GrowTape/issues/1)**
+
 Entwickelt von **Lemmy8495**.
 
 Ein schlankes, deutschsprachiges Mac-Tagebuch für Pflanzen, Fotos und persönliche Sortennotizen. Die Tagebuchdaten bleiben auf deinem Mac.
