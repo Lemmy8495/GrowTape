@@ -1,6 +1,6 @@
 # GrowTape
 
-**[Mac-Tester gesucht: Intel oder M-Chip, ab macOS 14](https://github.com/Lemmy8495/GrowTape/issues/1)**
+**[Mac-Tester gesucht: Apple-Chip, ab macOS 14](https://github.com/Lemmy8495/GrowTape/issues/1)**
 
 Entwickelt von **Lemmy8495**.
 
@@ -12,7 +12,9 @@ Ein schlankes, deutschsprachiges Mac-Tagebuch für Pflanzen, Fotos und persönli
 
 ## Download
 
-GrowTape 1.25.5 für **Intel-Macs und Macs mit M-Chip**, ab macOS 14. Beide Varianten stecken in derselben DMG. Öffne die DMG aus „Releases“ und ziehe GrowTape in den Ordner „Programme“. **Hinweis zur Installation:** macOS kann GrowTape beim ersten Start blockieren, weil die App nicht von Apple notarifiziert ist. Die Intel-Variante wurde gebaut und geprüft, aber noch nicht auf einem echten Intel-Mac gestartet. Es gibt keine iPhone-Version.
+[GrowTape 1.25.8 herunterladen](https://github.com/Lemmy8495/GrowTape/releases/tag/v1.25.8): für **Macs mit Apple-Chip (M-Serie)** ab macOS 14 (Sonoma). Öffne die DMG und ziehe GrowTape in „Programme“. macOS kann beim ersten Start einen Sicherheitshinweis anzeigen, da die App nicht von Apple notarifiziert ist.
+
+Für Intel-Macs bleibt die ältere [Universal-Version 1.25.5](https://github.com/Lemmy8495/GrowTape/releases/tag/v1.25.5) verfügbar. Es gibt keine iPhone-Version.
 
 ## Ausprobieren und Feedback
 
